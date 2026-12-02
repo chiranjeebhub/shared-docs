@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Funnel list redesign</title>
+<style>
+@page{size:A4;margin:14mm}
+body{font-family:-apple-system,Helvetica,Arial,sans-serif;color:#111;margin:0}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:#555;font-size:12px;margin-bottom:14px}
+.row{display:flex;gap:18px;align-items:flex-start;page-break-inside:avoid;margin-bottom:12px}
+.col{flex:1;text-align:center}
+.col img{width:100%;max-height:205mm;object-fit:contain;border-radius:10px;border:1px solid #ddd}
+.lbl{font-weight:700;font-size:13px;margin:6px 0}
+.lbl.b{color:#b42318}.lbl.a{color:#067647}
+ul{font-size:11.5px;line-height:1.5;margin:6px 0 0;padding-left:18px}
+.page{page-break-before:always}
+</style></head><body>
+<h1>Funnel list: before / after</h1>
+<div class="sub">NetworkChains mobile · components/garage/FunnelList.tsx · iPhone 17 Pro simulator, live data · 2 Dec 2026</div>
+<div class="row">
+ <div class="col"><div class="lbl b">BEFORE</div><img src="before.png"></div>
+ <div class="col"><div class="lbl a">AFTER</div><img src="after.png"></div>
+</div>
+<ul>
+<li>Titles were cut to a few letters (“I want t…”, “50 Pro…”) by 5 icon buttons; names now get the full width, up to 2 lines.</li>
+<li>Colour-coded tile per kind: AI (gold ✦), Custom (blue layers), Video Sales (purple camera); kind · date under the name.</li>
+<li>Product strip shows price and commission (e.g. ₹10 · 10% commission); tap to change.</li>
+<li>Raw hash link row removed. Copy link confirms in place (“Copied ✓” + haptic); Share is the one filled button.</li>
+<li>Large “My Funnels (18)” title and a gold New Funnel button.</li>
+</ul>
+<div class="row page">
+ <div class="col"><div class="lbl a">Filter by kind (Custom selected)</div><img src="after-filter.png"></div>
+ <div class="col"><div class="lbl a">⋯ menu</div><img src="after-more-sheet.png"></div>
+</div>
+<ul>
+<li>Filter chips with counts (All / Video Sales / Custom / AI), shown only when the list mixes kinds.</li>
+<li>⋯ sheet: Preview, Stats &amp; responses, Change product, Delete funnel. Delete now confirms in a dialog instead of tap-twice.</li>
+<li>Still open from this task: per-card stats (visits/leads), Draft/Live badge, sort, broader search, create-flow changes.</li>
+</ul>
+</body></html>
